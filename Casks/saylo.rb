@@ -1,6 +1,6 @@
 cask "saylo" do
-  version "1.4.1"
-  sha256 "ebcaa6ca801a6ae6128f5d33ad16e57ff43694005e2ab8c9bace7194548e0edc"
+  version "1.5.0"
+  sha256 "556055fa6f0a1ed2a4018aed49962934f7e0eb7062e3d2825bc5b69cca6bd8f5"
 
   url "https://github.com/netanelshoshan/homebrew-saylo/releases/download/v#{version}/Saylo.dmg"
   name "Saylo"

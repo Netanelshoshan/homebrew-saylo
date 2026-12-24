@@ -3,6 +3,32 @@
     <channel>
         <title>Saylo</title>
         <item>
+            <title>1.5.0</title>
+            <pubDate>Thu, 24 Dec 2026 11:59:21 +0200</pubDate>
+            <link>https://github.com/netanelshoshan/homebrew-saylo</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/netanelshoshan/homebrew-saylo/releases</sparkle:fullReleaseNotesLink>
+            <sparkle:version>210121</sparkle:version>
+            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<!DOCTYPE html>
+<meta charset="utf-8">
+<title>Saylo 1.5.0</title>
+<h1>Saylo 1.5.0</h1>
+<pre style="font: 13px -apple-system, BlinkMacSystemFont, sans-serif; white-space: pre-wrap">A new look for dictation, Hebrew, and a short setup for new users.
+
+- Dictation now shows in a small pill at the bottom of the screen, with your words as you speak. It replaces the notch display and its older listening styles.
+- Dictate in Hebrew and 22 more languages with Apple&#x27;s on-device dictation. Hebrew has no automatic punctuation yet, and English words inside Hebrew are often misspelled.
+- New installs start with a short setup: permissions, your shortcut, and a place to try it. The default is now holding the right Command key. If you already use Saylo, your shortcut stays as it is.
+- Fixed dictations that could come back empty when started right after another one.
+- Saylo starts listening before the pill and the start sound appear.
+- Qwen no longer repeats phrases or drops words in longer dictations. Whisper finishes long dictations faster and uses less memory.
+- Insights: the activity map is no longer blank, and today&#x27;s bar is no longer cut off.
+
+If your dictation language is set to Automatic and your Mac uses one of the new languages, Saylo now dictates in that language instead of English. You can change this in Settings.</pre>
+]]></description>
+            <enclosure url="https://github.com/netanelshoshan/homebrew-saylo/releases/download/v1.5.0/Saylo-v1.5.0.zip" length="21428356" type="application/octet-stream" sparkle:edSignature="pfxo3cTXOG9+v3vEyxhwLTIMSsO3cpWlyT6gNMj1Q7XtulDyZi0U14XGOiG7N5ZvYR10tP81zjG7ZbMIVA5EAg=="/>
+        </item>
+        <item>
             <title>1.4.1</title>
             <pubDate>Sat, 07 Nov 2026 18:30:19 +0200</pubDate>
             <link>https://github.com/netanelshoshan/homebrew-saylo</link>
@@ -78,22 +104,6 @@
 - First-run model downloads now report themselves: pressing the trigger while a model is downloading or loading shows live progress instead of a silent &quot;Preparing speech…&quot;.</pre>
 ]]></description>
             <enclosure url="https://github.com/netanelshoshan/homebrew-saylo/releases/download/v1.3.0/Saylo-v1.3.0.zip" length="21228816" type="application/octet-stream" sparkle:edSignature="aoaLBbFKnicdQURUhnd9V617Qt7D+8G98CsykFV4lrNkDb7iV37SXUM+pCIrBOvpVSKTK95Z0+2OxUg0H35QCw=="/>
-        </item>
-        <item>
-            <title>1.2.0</title>
-            <pubDate>Tue, 25 Aug 2026 13:40:58 -0400</pubDate>
-            <link>https://github.com/netanelshoshan/homebrew-saylo</link>
-            <sparkle:fullReleaseNotesLink>https://github.com/netanelshoshan/homebrew-saylo/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>210116</sparkle:version>
-            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<!DOCTYPE html>
-<meta charset="utf-8">
-<title>Saylo 1.2.0</title>
-<h1>Saylo 1.2.0</h1>
-<pre style="font: 13px -apple-system, BlinkMacSystemFont, sans-serif; white-space: pre-wrap">bug fixes</pre>
-]]></description>
-            <enclosure url="https://github.com/netanelshoshan/homebrew-saylo/releases/download/v1.2.0/Saylo-v1.2.0.zip" length="21213925" type="application/octet-stream" sparkle:edSignature="KX7PtWpDBYU5UYPWpjI/qFJJiKkWSp0+MABnMwd6esXPrwUIpfIS1zVHeIgk+PXFlrylz8BJrnHcPKoSlYaDBg=="/>
         </item>
     </channel>
 </rss>
